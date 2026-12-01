@@ -3,7 +3,7 @@
 repeats=0
 repeats_sum=0
 
-read ids < ../ids.txt
+read ids < ../input.txt
 IFS=',' read -ra ranges <<< "$ids"
 for range in "${ranges[@]}"; do
   IFS='-' read -r start end <<< "$range"

@@ -19,6 +19,6 @@ while read line; do
   max=$((max_first*10 + max_second))
   echo "max = $max"
   ((total+=max))
-done < ../batteries.txt
+done < ../input.txt
 
 echo "total = $total"

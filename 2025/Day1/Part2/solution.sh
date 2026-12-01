@@ -34,4 +34,4 @@ while read line; do
 
   echo "$line -> $pos | $zeros zeros"
   # read -r key </dev/tty
-done < ../codes.txt
+done < ../input.txt

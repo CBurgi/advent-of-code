@@ -25,6 +25,6 @@ while read line; do
   done
   echo "max = $max"
   ((total+=max))
-done < ../batteries.txt
+done < ../input.txt
 
 echo "total = $total"
